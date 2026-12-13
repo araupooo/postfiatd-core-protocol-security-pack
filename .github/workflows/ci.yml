@@ -1,0 +1,38 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify pack digests (stdlib)
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib, sys
+          bad=[]
+          for line in pathlib.Path("SHA256SUMS").read_text().splitlines():
+              digest, _, name = line.partition("  ")
+              actual = hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()
+              print(f"{actual}  {name}")
+              if actual != digest: bad.append(name)
+          print("primary digest sha256(SHA256SUMS) =",
+                hashlib.sha256(pathlib.Path("SHA256SUMS").read_bytes()).hexdigest())
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Clone pinned source and diff inventory (excluding files_scanned)
+        run: |
+          git clone --filter=blob:none https://github.com/postfiatorg/postfiatd.git /tmp/postfiatd
+          git -C /tmp/postfiatd checkout 0085a1ff885d6a446369cf73a4430f75af22be55
+          python3 tools/inventory.py --root /tmp/postfiatd --out /tmp/inventory.json
+          python3 - <<'PY'
+          import json, sys
+          a=json.load(open("evidence/inventory.json")); b=json.load(open("/tmp/inventory.json"))
+          a.pop("files_scanned",None); b.pop("files_scanned",None)
+          if a!=b:
+              print("inventory diff (excluding files_scanned)"); sys.exit(1)
+          print("inventory matches pinned source (excluding files_scanned)")
+          PY
+      - name: Rerun harness and diff against recorded output
+        run: |
+          python3 tools/harness.py > /tmp/harness-output.txt
+          diff -u evidence/harness-output.txt /tmp/harness-output.txt
