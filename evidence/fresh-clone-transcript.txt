@@ -1,0 +1,22 @@
+$ git clone <pack> pack-clone && cd pack-clone
+$ sha256sum -c SHA256SUMS
+.github/workflows/ci.yml: OK
+README.md: OK
+docs/assessment.md: OK
+docs/claim-index.md: OK
+docs/findings.md: OK
+evidence/fresh-clone-transcript.txt: OK
+evidence/harness-output.txt: OK
+evidence/inventory.json: OK
+tools/harness.py: OK
+tools/inventory.py: OK
+$ python3 tools/harness.py | tail -1
+SUMMARY cases=47 pass=47 fail=0
+$ python3 tools/harness.py > /tmp/h.txt && diff evidence/harness-output.txt /tmp/h.txt && echo harness-output-identical
+harness-output-identical
+$ ls
+README.md
+SHA256SUMS
+docs
+evidence
+tools

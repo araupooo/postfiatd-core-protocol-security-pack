@@ -1,0 +1,1239 @@
+{
+  "categories": {
+    "consensus_messages": 77,
+    "object_validation": 36,
+    "overlay_framing": 35,
+    "serial_iter_bounds": 33,
+    "tx_deserialization": 7,
+    "tx_validity_and_apply": 16
+  },
+  "entries": [
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 151,
+      "text": "stringIsUint256Sized(std::string const& pBuffStr)"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1146,
+      "text": "fee_.update(Resource::feeInvalidData, \"manifest batch limit\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1316,
+      "text": "Resource::feeInvalidData * malformed,"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1325,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMTransaction> const& m)"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1331,
+      "text": "PeerImp::handleTransaction("
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1338,
+      "text": "(\"ripple::PeerImp::handleTransaction : valid inputs\"));"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1358,
+      "text": "// Charge strongly for attempting to relay a txn with tfInnerBatchTxn"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1364,
+      "text": "* If the `tfInnerBatchTxn` flag is set, and the amendment is"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1367,
+      "text": "* If the `tfInnerBatchTxn` flag is set, and the amendment is *not*"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1376,
+      "text": "if (stx->isFlag(tfInnerBatchTxn))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1379,
+      "text": "\"tfInnerBatchTxn (handleTransaction).\";"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1463,
+      "text": "if (fee_.fee < Resource::feeInvalidData)"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1464,
+      "text": "fee_.update(Resource::feeInvalidData, \"tx invalid\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1475,
+      "text": "fee_.update(Resource::feeInvalidData, \"get_ledger \" + msg);"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1507,
+      "text": "if (m->has_ledgerhash() && !stringIsUint256Sized(m->ledgerhash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1574,
+      "text": "Resource::feeMalformedRequest, \"proof_path_request disabled\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1591,
+      "text": "Resource::feeMalformedRequest,"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1612,
+      "text": "Resource::feeMalformedRequest, \"proof_path_response disabled\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1621,
+      "text": "fee_.update(Resource::feeInvalidData, \"proof_path_response\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1637,
+      "text": "Resource::feeMalformedRequest, \"replay_delta_request disabled\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1653,
+      "text": "Resource::feeMalformedRequest,"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1675,
+      "text": "Resource::feeMalformedRequest, \"replay_delta_response disabled\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1684,
+      "text": "fee_.update(Resource::feeInvalidData, \"replay_delta_response\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1697,
+      "text": "fee_.update(Resource::feeInvalidData, msg);"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1702,
+      "text": "if (!stringIsUint256Sized(m->ledgerhash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1785,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMProposeSet> const& m)"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1798,
+      "text": "Resource::feeInvalidSignature,"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1803,
+      "text": "if (!stringIsUint256Sized(set.currenttxhash()) ||"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1804,
+      "text": "!stringIsUint256Sized(set.previousledger()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1807,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"bad hashes\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1906,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMStatusChange> const& m)"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1950,
+      "text": "m->has_ledgerhash() && stringIsUint256Sized(m->ledgerhash())};"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1968,
+      "text": "stringIsUint256Sized(m->ledgerhashprevious()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2122,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMHaveTransactionSet> const& m)"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2124,
+      "text": "if (!stringIsUint256Sized(m->hash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2126,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"bad hash\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2277,
+      "text": "fee_.update(Resource::feeInvalidData, \"expired\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2288,
+      "text": "Resource::feeInvalidSignature, \"invalid list disposition\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2293,
+      "text": "fee_.update(Resource::feeInvalidData, \"version\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2392,
+      "text": "fee_.update(Resource::feeInvalidData, e.what());"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2418,
+      "text": "fee_.update(Resource::feeInvalidData, \"wrong version\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2432,
+      "text": "fee_.update(Resource::feeInvalidData, e.what());"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2437,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMValidation> const& m)"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2441,
+      "text": "JLOG(p_journal_.warn()) << \"Validation: Too small\";"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2442,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"too small\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2472,
+      "text": "fee_.update(Resource::feeInvalidData, e.what());"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2572,
+      "text": "fee_.update(Resource::feeMalformedRequest, e.what());"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2591,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"object count\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2613,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"disabled\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2637,
+      "text": "if (!stringIsUint256Sized(packet.ledgerhash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2639,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"ledger hash\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2654,
+      "text": "if (obj.has_hash() && stringIsUint256Sized(obj.hash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2689,
+      "text": "if (obj.has_hash() && stringIsUint256Sized(obj.hash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2742,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"disabled\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2767,
+      "text": "if (!stringIsUint256Sized(m->hashes(i)))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2771,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"hash size\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2811,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"disabled\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2841,
+      "text": "fee_.update(Resource::feeInvalidData, \"squelch no pubkey\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2848,
+      "text": "fee_.update(Resource::feeInvalidData, \"squelch bad pubkey\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2866,
+      "text": "fee_.update(Resource::feeInvalidData, \"squelch duration\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2904,
+      "text": "if (!stringIsUint256Sized(packet->ledgerhash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2907,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"hash size\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2936,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"too big\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2944,
+      "text": "if (!stringIsUint256Sized(obj.hash()))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2946,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"hash size\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2958,
+      "text": "fee_.update(Resource::feeMalformedRequest, \"tx not found\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2995,
+      "text": "* If the `tfInnerBatchTxn` flag is set, and the amendment is"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2998,
+      "text": "* If the `tfInnerBatchTxn` flag is set, and the amendment is *not*"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3007,
+      "text": "if (stx->isFlag(tfInnerBatchTxn))"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3010,
+      "text": "\"tfInnerBatchTxn (checkSignature).\";"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3089,
+      "text": "Resource::feeInvalidSignature,"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3112,
+      "text": "charge(Resource::feeInvalidSignature, \"tx (impossible)\");"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3127,
+      "text": "charge(Resource::feeInvalidData, \"tx \"s + ex.what());"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3147,
+      "text": "charge(Resource::feeInvalidSignature, desc);"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3185,
+      "text": "charge(Resource::feeInvalidSignature, desc);"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3216,
+      "text": "charge(Resource::feeMalformedRequest, \"validation \"s + ex.what());"
+    },
+    {
+      "category": "consensus_messages",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3386,
+      "text": "Resource::feeMalformedRequest, \"get_ledger ledgerSeq\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STObject.h",
+      "line": 107,
+      "text": "bool requireCanonicalOrder = false);"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STObject.h",
+      "line": 128,
+      "text": "applyTemplate(SOTemplate const& type);"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STObject.h",
+      "line": 131,
+      "text": "applyTemplateFromSField(SField const&);"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STObject.h",
+      "line": 140,
+      "text": "set(SerialIter& u, int depth = 0, bool requireCanonicalOrder = false);"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STValidation.h",
+      "line": 65,
+      "text": "requireCanonicalOrder: whether to require the fields to be in"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STValidation.h",
+      "line": 66,
+      "text": "canonical order. Peer input must require it, so that a re-encoded"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STValidation.h",
+      "line": 72,
+      "text": "bool requireCanonicalOrder;"
+    },
+    {
+      "category": "object_validation",
+      "file": "include/xrpl/protocol/STValidation.h",
+      "line": 200,
+      "text": "options.requireCanonicalOrder)"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STArray.cpp",
+      "line": 85,
+      "text": "<< \"Unknown field: \" << type << \"/\" << field;"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STArray.cpp",
+      "line": 86,
+      "text": "Throw<std::runtime_error>(\"Unknown field\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STArray.cpp",
+      "line": 97,
+      "text": "v_.back().applyTemplateFromSField(fn);  // May throw"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 81,
+      "text": "bool requireCanonicalOrder)"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 85,
+      "text": "set(sit, 0, requireCanonicalOrder);"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 86,
+      "text": "applyTemplate(type);  // May throw"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 93,
+      "text": "if (depth > 10)"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 94,
+      "text": "Throw<std::runtime_error>(\"Maximum nesting depth of STObject exceeded\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 176,
+      "text": "STObject::applyTemplate(SOTemplate const& type)"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 182,
+      "text": "JLOG(debugLog().error()) << \"STObject::applyTemplate failed: \" << text;"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 201,
+      "text": "\"may not be explicitly set to default.\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 210,
+      "text": "throwFieldErr(e.sField().fieldName, \"is required but missing.\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 221,
+      "text": "e->getFName().getName(), \"found in disallowed location.\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 230,
+      "text": "STObject::applyTemplateFromSField(SField const& sField)"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 235,
+      "text": "applyTemplate(*elements);  // May throw"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 240,
+      "text": "STObject::set(SerialIter& sit, int depth, bool requireCanonicalOrder)"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 267,
+      "text": "<< \"Encountered object with embedded end-of-array marker\";"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 268,
+      "text": "Throw<std::runtime_error>(\"Illegal end-of-array marker in object\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 274,
+      "text": "JLOG(debugLog().error()) << \"Unknown field: field_type=\" << type"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 276,
+      "text": "Throw<std::runtime_error>(\"Unknown field\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 279,
+      "text": "if (requireCanonicalOrder && prevFieldCode.has_value() &&"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 283,
+      "text": "<< \"Fields in object are not in canonical order\";"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 285,
+      "text": "\"Fields in object are not in canonical order\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 294,
+      "text": "obj->applyTemplateFromSField(fn);  // May throw"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 307,
+      "text": "Throw<std::runtime_error>(\"Duplicate field detected\");"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STObject.cpp",
+      "line": 717,
+      "text": "ret.applyTemplateFromSField(field);"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STVar.cpp",
+      "line": 122,
+      "text": "if (depth > 10)"
+    },
+    {
+      "category": "object_validation",
+      "file": "src/libxrpl/protocol/STVar.cpp",
+      "line": 123,
+      "text": "Throw<std::runtime_error>(\"Maximum nesting depth of STVar exceeded\");"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/Message.h",
+      "line": 34,
+      "text": "constexpr std::size_t maximiumMessageSize = megabytes(64);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/Message.h",
+      "line": 37,
+      "text": "constexpr std::size_t maximumPingMessageSize = kilobytes(1);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/Message.cpp",
+      "line": 45,
+      "text": "if (messageBytes >= maximiumMessageSize)"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/Message.cpp",
+      "line": 51,
+      "text": "<< \" bytes=\" << messageBytes << \" limit=\" << maximiumMessageSize;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 128,
+      "text": "std::uint32_t payload_wire_size = 0;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 131,
+      "text": "std::uint32_t uncompressed_size = 0;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 170,
+      "text": "parseMessageHeader("
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 181,
+      "text": "\"ripple::detail::parseMessageHeader : non-empty buffer\");"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 201,
+      "text": "ec = make_error_code(boost::system::errc::protocol_error);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 209,
+      "text": "ec = make_error_code(boost::system::errc::protocol_error);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 214,
+      "text": "hdr.payload_wire_size = (hdr.payload_wire_size << 8) + *iter++;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 217,
+      "text": "hdr.payload_wire_size &= 0x0FFFFFFF;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 219,
+      "text": "hdr.total_wire_size = hdr.header_size + hdr.payload_wire_size;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 225,
+      "text": "hdr.uncompressed_size = (hdr.uncompressed_size << 8) + *iter++;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 246,
+      "text": "hdr.payload_wire_size = (hdr.payload_wire_size << 8) + *iter++;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 248,
+      "text": "hdr.uncompressed_size = hdr.payload_wire_size;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 249,
+      "text": "hdr.total_wire_size = hdr.header_size + hdr.payload_wire_size;"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 267,
+      "text": "parseMessageContent(MessageHeader const& header, Buffers const& buffers)"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 281,
+      "text": "payload.resize(header.uncompressed_size);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 285,
+      "text": "header.payload_wire_size,"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 287,
+      "text": "header.uncompressed_size,"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 299,
+      "text": "m->DiscardUnknownFields();"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 313,
+      "text": "auto const m = parseMessageContent<T>(header, buffers);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 321,
+      "text": "header.payload_wire_size,"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 322,
+      "text": "header.uncompressed_size,"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 346,
+      "text": "invokeProtocolMessage("
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 358,
+      "text": "auto header = detail::parseMessageHeader(result.second, buffers, size);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 364,
+      "text": "// protocol_error) and signal an error."
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 372,
+      "text": "if (header->payload_wire_size >= maximiumMessageSize ||"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 373,
+      "text": "header->uncompressed_size >= maximiumMessageSize)"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 375,
+      "text": "result.second = make_error_code(boost::system::errc::message_size);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 383,
+      "text": "result.second = make_error_code(boost::system::errc::protocol_error);"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 388,
+      "text": "header->uncompressed_size + header->header_size >"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 389,
+      "text": "maximumPingMessageSize)"
+    },
+    {
+      "category": "overlay_framing",
+      "file": "src/xrpld/overlay/detail/ProtocolMessage.h",
+      "line": 391,
+      "text": "result.second = make_error_code(boost::system::errc::message_size);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "include/xrpl/protocol/Serializer.h",
+      "line": 316,
+      "text": "static constexpr int maxVLLength = 918744;"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "include/xrpl/protocol/Serializer.h",
+      "line": 319,
+      "text": "decodeLengthLength(int b1);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "include/xrpl/protocol/Serializer.h",
+      "line": 321,
+      "text": "decodeVLLength(int b1);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "include/xrpl/protocol/Serializer.h",
+      "line": 323,
+      "text": "decodeVLLength(int b1, int b2);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "include/xrpl/protocol/Serializer.h",
+      "line": 325,
+      "text": "decodeVLLength(int b1, int b2, int b3);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "include/xrpl/protocol/Serializer.h",
+      "line": 329,
+      "text": "encodeLengthLength(int length);  // length to encode length"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 202,
+      "text": "(ret + vector.size() + encodeLengthLength(vector.size())),"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 250,
+      "text": "else if (length <= maxVLLength)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 265,
+      "text": "Serializer::encodeLengthLength(int length)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 276,
+      "text": "if (length <= maxVLLength)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 284,
+      "text": "Serializer::decodeLengthLength(int b1)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 303,
+      "text": "Serializer::decodeVLLength(int b1)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 315,
+      "text": "Serializer::decodeVLLength(int b1, int b2)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 327,
+      "text": "Serializer::decodeVLLength(int b1, int b2, int b3)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 337,
+      "text": "// Accept only lengths the encoder can write back; see maxVLLength."
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 338,
+      "text": "if (length > maxVLLength)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 360,
+      "text": "SerialIter::skip(int length)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 370,
+      "text": "SerialIter::get8()"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 382,
+      "text": "SerialIter::get16()"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 394,
+      "text": "SerialIter::get32()"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 407,
+      "text": "SerialIter::get64()"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 446,
+      "text": "SerialIter::getFieldID(int& type, int& name)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 474,
+      "text": "SerialIter::getRawHelper(int size)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 496,
+      "text": "SerialIter::getRaw(int size)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 502,
+      "text": "SerialIter::getVLDataLength()"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 506,
+      "text": "int lenLen = Serializer::decodeLengthLength(b1);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 509,
+      "text": "datLen = Serializer::decodeVLLength(b1);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 514,
+      "text": "datLen = Serializer::decodeVLLength(b1, b2);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 519,
+      "text": "lenLen == 3, \"ripple::SerialIter::getVLDataLength : lenLen is 3\");"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 522,
+      "text": "datLen = Serializer::decodeVLLength(b1, b2, b3);"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 528,
+      "text": "SerialIter::getSlice(std::size_t bytes)"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 541,
+      "text": "SerialIter::getVL()"
+    },
+    {
+      "category": "serial_iter_bounds",
+      "file": "src/libxrpl/protocol/Serializer.cpp",
+      "line": 547,
+      "text": "SerialIter::getVLBuffer()"
+    },
+    {
+      "category": "tx_deserialization",
+      "file": "include/xrpl/protocol/Protocol.h",
+      "line": 42,
+      "text": "std::size_t constexpr txMinSizeBytes = 32;"
+    },
+    {
+      "category": "tx_deserialization",
+      "file": "include/xrpl/protocol/Protocol.h",
+      "line": 45,
+      "text": "std::size_t constexpr txMaxSizeBytes = megabytes(1);"
+    },
+    {
+      "category": "tx_deserialization",
+      "file": "include/xrpl/protocol/STTx.h",
+      "line": 232,
+      "text": "inline STTx::STTx(SerialIter&& sit) : STTx(sit)"
+    },
+    {
+      "category": "tx_deserialization",
+      "file": "src/libxrpl/protocol/STTx.cpp",
+      "line": 97,
+      "text": "STTx::STTx(SerialIter& sit) : STObject(sfTransaction)"
+    },
+    {
+      "category": "tx_deserialization",
+      "file": "src/libxrpl/protocol/STTx.cpp",
+      "line": 101,
+      "text": "if ((length < txMinSizeBytes) || (length > txMaxSizeBytes))"
+    },
+    {
+      "category": "tx_deserialization",
+      "file": "src/libxrpl/protocol/STTx.cpp",
+      "line": 102,
+      "text": "Throw<std::runtime_error>(\"Transaction length invalid\");"
+    },
+    {
+      "category": "tx_deserialization",
+      "file": "src/libxrpl/protocol/STTx.cpp",
+      "line": 105,
+      "text": "Throw<std::runtime_error>(\"Transaction contains an object terminator\");"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/apply.h",
+      "line": 39,
+      "text": "@see checkValidity, forceValidity"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/apply.h",
+      "line": 64,
+      "text": "checkValidity("
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/apply.h",
+      "line": 77,
+      "text": "@see checkValidity, Validity"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/applySteps.h",
+      "line": 266,
+      "text": "preflight("
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/applySteps.h",
+      "line": 274,
+      "text": "preflight("
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/applySteps.h",
+      "line": 312,
+      "text": "preclaim("
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 44,
+      "text": "checkValidity("
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 70,
+      "text": "if (!passesLocalChecks(tx, reason))"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 89,
+      "text": "rules.enabled(featureRequireFullyCanonicalSig)"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 90,
+      "text": "? STTx::RequireFullyCanonicalSig::yes"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 91,
+      "text": ": STTx::RequireFullyCanonicalSig::no;"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 93,
+      "text": "auto const sigVerify = tx.checkSign(requireCanonicalSig, rules);"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 115,
+      "text": "if (!passesLocalChecks(tx, reason))"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 151,
+      "text": "return doApply(preclaim(preflightChecks(), app, view), app, view);"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 163,
+      "text": "return preflight(app, view.rules(), tx, flags, j);"
+    },
+    {
+      "category": "tx_validity_and_apply",
+      "file": "src/xrpld/app/tx/detail/apply.cpp",
+      "line": 177,
+      "text": "return preflight(app, view.rules(), parentBatchId, tx, flags, j);"
+    }
+  ],
+  "entry_count": 204,
+  "files_scanned": 147,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}

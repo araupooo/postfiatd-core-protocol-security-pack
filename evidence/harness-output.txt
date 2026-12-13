@@ -1,0 +1,48 @@
+VL-01 PASS expected=accept observed=accept input_sha256=e4ff5e7d7a7f08e9800a3e25cb774533cb20040df30b6ba10f956f9acd0eb3f7 detail=ok :: VL 1-byte max 192
+VL-02 PASS expected=accept observed=accept input_sha256=e27d01d81618d33a6ca12257f8b23a6e24ae7a2dbe05a1a8f98416efa174e35b detail=ok :: VL 2-byte min 193
+VL-03 PASS expected=accept observed=accept input_sha256=def1e0885184cca73afc582c50470a0c10851a849027a1dd1d2aacc482b2516a detail=ok :: VL 2-byte max 12480
+VL-04 PASS expected=accept observed=accept input_sha256=48b074dda28982605594f33b7177fb5e69a278057207d64932ec4595de604389 detail=ok :: VL 3-byte min 12481
+VL-05 PASS expected=accept observed=accept input_sha256=48002113a9e5334b19291aa19c5ab24e89fbd10c85006a745af0990da2bc9648 detail=ok :: VL max 918744
+VL-06 PASS expected=reject observed=reject input_sha256=9df38dad73ca99b344f29296a5099dc597fa02e6239b6531e6c1e191cd130d90 detail=len>918744 :: VL 918745 over maxVLLength
+VL-07 PASS expected=reject observed=reject input_sha256=a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89 detail=b1>254 :: VL first byte 255
+VL-08 PASS expected=reject observed=reject input_sha256=7c5bd2d144fdde498406edcb9fe60ce65b0dfa5f2dd7a7617f505e3d46d68bdb detail=truncated 2-byte VL length :: VL truncated 2-byte
+VL-09 PASS expected=reject observed=reject input_sha256=8b7a5be2790c5652a4fdd185410064294d5cf3de9042f38ba087e4de3cf0bb8b detail=truncated 3-byte VL length :: VL truncated 3-byte
+VL-10 PASS expected=reject observed=reject input_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 detail=truncated VL length :: VL empty
+SI-01 PASS expected=accept observed=accept input_sha256=039058c6f2c0cb492c533b0a4d14ef77cc0f78abccced5287d84a1a2011cfb81 detail=ok :: getRaw within bounds
+SI-02 PASS expected=reject observed=reject input_sha256=4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a detail=invalid SerialIter getRaw :: getRaw past end
+SI-03 PASS expected=reject observed=reject input_sha256=bc7b37cf2db4359d926a3b94ecb623f879535404d29af460b9f9a1a2927120a3 detail=invalid SerialIter getRaw :: VL length exceeds remaining bytes
+OB-01 PASS expected=accept observed=accept input_sha256=8a6ae15122001229edb8866f56e342af12ae8187203c3e3b33931743e7c0c48d detail=ok :: object canonical order ok
+OB-02 PASS expected=reject observed=reject input_sha256=d19b84a729d74792fbcc85d9f6b68fcf43d0213248a55af0d7df0462c229c096 detail=Fields in object are not in canonical order :: object out of canonical order (required)
+OB-03 PASS expected=accept observed=accept input_sha256=d19b84a729d74792fbcc85d9f6b68fcf43d0213248a55af0d7df0462c229c096 detail=ok :: object out of order, canonical not required (tx path)
+OB-04 PASS expected=reject observed=reject input_sha256=03ebfc2d40db30128bccfcea3aa3e32abd00335d2054f06631f31fe711a3be58 detail=Duplicate field detected :: duplicate field
+OB-05 PASS expected=reject observed=reject input_sha256=c27bfd092e0eac3f0eb499b67d45f8361accd1900cfabafc9dc7e9fe0099c4f1 detail=Unknown field :: unknown field
+OB-06 PASS expected=reject observed=reject input_sha256=e9e3d6b5ac2cae36f2934dd0c9333e8aa5fc82efa26d86d7a831d2ce4ec2d6f9 detail=Illegal end-of-array marker in object :: end-of-array marker in object
+OB-07 PASS expected=accept observed=accept input_sha256=7f5a8432b4e3cd2bea0d58ad79ddf8f509bfbba70f2d3eac7742bbd84ea90aa5 detail=ok :: depth 10 ok
+OB-08 PASS expected=reject observed=reject input_sha256=64d72346ac14c9a961605969948fced999ff267a4d52a4a48e8ee6474a6d7cc8 detail=Maximum nesting depth of STObject exceeded :: depth 11 exceeds
+TX-01 PASS expected=reject observed=reject input_sha256=eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f detail=Transaction length invalid :: tx size 31
+TX-02 PASS expected=accept observed=accept input_sha256=e29c9c180c6279b0b02abd6a1801c7c04082cf486ec027aa13515e4f3884bb6b detail=ok :: tx size 32
+TX-03 PASS expected=accept observed=accept input_sha256=50b4b069390c1d7966da182649bb2caddb412a2f9012425b5e9ec0ef4ec68545 detail=ok :: tx size 1048576
+TX-04 PASS expected=reject observed=reject input_sha256=50654111f3dbc5dc7ecbc50bc8e1df33598ce9d14bb8067927473fb50f2936ff detail=Transaction length invalid :: tx size 1048577
+TX-05 PASS expected=reject observed=reject input_sha256=5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9 detail=Transaction length invalid :: tx size 0
+FR-01 PASS expected=accept observed=accept input_sha256=dda3bd5c8e7d611d7979f34a476d494f5e82faf80dad02b3de36fabf4cd27092 detail=ok :: uncompressed frame ok
+FR-02 PASS expected=accept observed=accept input_sha256=364c430ab79880f4893468c021bcc988c294ac939d9c204295150fe9b8ca5eba detail=ok :: uncompressed payload 64MiB-1
+FR-03 PASS expected=reject observed=reject input_sha256=c729bbfeda6ea278a8847d2c332aad4bcb2ff6926079b064e80e68f6ad2ffc26 detail=no_message: invalid header marker :: uncompressed payload 64MiB (exceeds 26-bit field, invalid marker)
+FR-04 PASS expected=reject observed=reject input_sha256=cfc0451f020a906f39d35b398cf61fbbbc58ec4d0ca4501cdcc422ecd1f2cc31 detail=message_size: >=64MiB :: compressed uncompressed_size 64MiB (pre-allocation reject)
+FR-05 PASS expected=reject observed=reject input_sha256=f635ddf84deb57b0b2231060eaeb6f80cf40323dd7c9ef1cefb79f9f10af6d14 detail=reserved bits set: protocol_error :: compressed reserved bits set
+FR-06 PASS expected=reject observed=reject input_sha256=15cfc64391a8dd70d456b52c2e691b38f298984863c641cad5659ef6f5a755bb detail=unknown compression algorithm: protocol_error :: compressed unknown algorithm
+FR-07 PASS expected=reject observed=reject input_sha256=5b6ae2a9be51d797ac8ed0e8ccb6a0cc2957d92a4003a24d354702b2e1dbc684 detail=no_message: invalid header marker :: invalid header marker (0x40)
+FR-08 PASS expected=reject observed=reject input_sha256=cf7605ed1bc735f6c825554154627467e1cac9df54cee8699218ed434603c568 detail=incomplete header (need more bytes) :: truncated uncompressed header
+FR-09 PASS expected=accept observed=accept input_sha256=777c97a6ad7e193cca1fa6142c0d6b49f16a2bbb24c25f4758abc2e5b799096b detail=ok :: ping at 1KiB limit
+FR-10 PASS expected=reject observed=reject input_sha256=549a342cb9219f8742ca04542a181006cefb655f369f4bf38e5715291c28aba5 detail=message_size: ping over 1KiB :: ping over 1KiB limit
+CS-01 PASS expected=accept observed=accept input_sha256=cf7bb32088088c5ef9550d233045111ae3c7a8fa43a5d1c54e09f71ee7446beb detail=ok :: proposal sig 64B secp256k1 hashes 32B
+CS-02 PASS expected=accept observed=accept input_sha256=9a63465c978a8aa1ab35440c8450632c62f5ceb591e14ac9a75a01e4a4c45f3a detail=ok :: proposal sig 72B ok
+CS-03 PASS expected=reject observed=reject input_sha256=127852c9b4d9323576bf78198027529ac77303faab239e6609da4b421d1c2431 detail=Proposal: malformed (signature/key) :: proposal sig 63B
+CS-04 PASS expected=reject observed=reject input_sha256=e27790fef2f912f37b15de9e14d7119d620ac1b20273ed65e3ff7a81e0b9b51c detail=Proposal: malformed (signature/key) :: proposal sig 73B
+CS-05 PASS expected=reject observed=reject input_sha256=04d35a59c8808af8d56f9fb2d10db28cff1c10abf4c5a3cf19240cf86a3ec570 detail=Proposal: malformed (signature/key) :: proposal non-secp256k1 key type
+CS-06 PASS expected=reject observed=reject input_sha256=24352879e5bdeb58cf05af486cd6c7af7f69bbcb30a113be0a21c0cab5ca2db6 detail=Proposal: malformed (bad hashes) :: proposal currenttxhash 31B
+CS-07 PASS expected=reject observed=reject input_sha256=bcfa15b575bc84447406c2cf361a63b497606bc719d0df99ae0907d21c9b3ec9 detail=Proposal: malformed (bad hashes) :: proposal previousledger 33B
+CS-08 PASS expected=reject observed=reject input_sha256=4b47930239dab42dc705d4a97f513be442b223e230417a792dc6adf467781419 detail=Validation: Too small :: validation 49B too small
+CS-09 PASS expected=accept observed=accept input_sha256=0ab955c1ed564875ae4d0621de27339b1dda4be7da471e82f7693dfe13719780 detail=ok :: validation 50B canonical ok
+CS-10 PASS expected=reject observed=reject input_sha256=c7d2c7519714001f7c107ee63339974a0564c3ee28ccf857ec2e2cf79fa6aeea detail=Fields in object are not in canonical order :: validation non-canonical field order
+CS-11 PASS expected=reject observed=reject input_sha256=475c7b4f10a3f089679d4827d46b753549a52635aa5cc6a51ce37bbbaaeae161 detail=Fields in object are not in canonical order :: validation duplicate field
+SUMMARY cases=47 pass=47 fail=0
